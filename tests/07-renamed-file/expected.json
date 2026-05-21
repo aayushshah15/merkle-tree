@@ -1,0 +1,10 @@
+[
+  {
+    "path": "notes/new-name.md",
+    "kind": "added"
+  },
+  {
+    "path": "notes/old-name.md",
+    "kind": "removed"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "path": "links/retargeted",
+    "kind": "modified"
+  },
+  {
+    "path": "links/was-link",
+    "kind": "type_changed"
+  }
+]

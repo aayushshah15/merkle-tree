@@ -1,0 +1,14 @@
+[
+  {
+    "path": "pkg/new-mod/helpers/util.test.ts",
+    "kind": "added"
+  },
+  {
+    "path": "pkg/new-mod/helpers/util.ts",
+    "kind": "added"
+  },
+  {
+    "path": "pkg/new-mod/index.ts",
+    "kind": "added"
+  }
+]

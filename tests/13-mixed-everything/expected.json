@@ -1,0 +1,26 @@
+[
+  {
+    "path": "config",
+    "kind": "type_changed"
+  },
+  {
+    "path": "pkg/new-mod/index.ts",
+    "kind": "added"
+  },
+  {
+    "path": "pkg/new-mod/inner.ts",
+    "kind": "added"
+  },
+  {
+    "path": "src/legacy/old.ts",
+    "kind": "removed"
+  },
+  {
+    "path": "src/util/arrays.ts",
+    "kind": "added"
+  },
+  {
+    "path": "src/util/strings.ts",
+    "kind": "modified"
+  }
+]
