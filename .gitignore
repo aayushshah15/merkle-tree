@@ -12,3 +12,8 @@ tests/14-symlinks/right/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Candidate workspace + runner dependencies
+src/
+node_modules/
+package-lock.json
